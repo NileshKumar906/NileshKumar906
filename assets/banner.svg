@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="265" viewBox="0 0 900 265" role="img" aria-labelledby="title desc">
+  <title id="title">Nilesh Kumar — Software Developer and Problem Solver</title>
+  <desc id="desc">A midnight-blue developer portfolio banner with an animated circuit motif.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#081221"/><stop offset="1" stop-color="#171b37"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#54e4d2"/><stop offset="1" stop-color="#a99aff"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#7384a6" stroke-opacity=".12" fill="none"/></pattern>
+    <radialGradient id="halo"><stop stop-color="#8170ff" stop-opacity=".22"/><stop offset="1" stop-color="#8170ff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="1" y="1" width="898" height="263" rx="18" fill="url(#bg)" stroke="#34425f"/>
+  <rect x="1" y="1" width="898" height="263" rx="18" fill="url(#grid)"/>
+  <ellipse cx="735" cy="133" rx="155" ry="120" fill="url(#halo)"/>
+  <rect x="36" y="29" width="82" height="4" rx="2" fill="url(#accent)"/>
+  <g font-family="monospace" font-size="13" letter-spacing="2" fill="#9babc7">
+    <text x="36" y="57">PORTFOLIO / 01</text><text x="864" y="33" text-anchor="end">@NileshKumar906</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="36" y="116" fill="#f2f6ff" font-size="48" font-weight="700" letter-spacing="-1">Nilesh Kumar</text>
+    <text x="38" y="151" fill="#67e8d5" font-size="23" font-weight="600">Software Developer · Problem Solver</text>
+    <text x="38" y="181" fill="#b9c6db" font-size="17">Building practical software, one problem at a time.</text>
+  </g>
+  <rect x="36" y="211" width="326" height="28" rx="14" fill="#112d36" stroke="#2d5e65"/>
+  <circle cx="52" cy="225" r="4" fill="#60e4bd"><animate attributeName="opacity" values="1;.35;1" dur="2.8s" repeatCount="indefinite"/></circle>
+  <text x="65" y="229" fill="#9af1d7" font-family="monospace" font-size="11" letter-spacing=".8">OPEN TO SDE / FULL-STACK INTERNSHIPS</text>
+  <g transform="translate(734 137)" fill="none">
+    <circle r="83" stroke="#344566" stroke-dasharray="2 6"/>
+    <circle r="61" stroke="#53648a" stroke-opacity=".65"/>
+    <g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
+      <path d="M0 -83A83 83 0 0 1 83 0" stroke="#5de3d4" stroke-width="2" stroke-linecap="round"/>
+      <path d="M0 83A83 83 0 0 1 -83 0" stroke="#ac9cff" stroke-width="2" stroke-linecap="round"/>
+      <circle cy="-83" r="4" fill="#5de3d4"/><circle cy="83" r="4" fill="#ac9cff"/>
+    </g>
+    <path d="M-18 -23L-42 0 -18 23M18 -23L42 0 18 23" stroke="#e4edff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M9 -29L-9 29" stroke="#66e7d7" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g fill="none" stroke="#6076a4" stroke-opacity=".7"><path d="M642 137H614L592 115H568M826 137H850L870 117"/><circle cx="568" cy="115" r="3"/><circle cx="870" cy="117" r="3"/></g>
+  <text x="734" y="242" text-anchor="middle" fill="#9babc7" font-family="monospace" font-size="10" letter-spacing="2">BUILD / ITERATE / LEARN</text>
+</svg>

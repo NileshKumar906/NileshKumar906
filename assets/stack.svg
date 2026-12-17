@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" role="img" aria-label="Technical toolkit: C++, Python, JavaScript, Dart, Flutter, Node.js, Express, Flask, MongoDB and Git">
+ <rect x="1" y="1" width="898" height="208" rx="16" fill="#0d1729" stroke="#34425f"/>
+ <g font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#cbd8ee">
+  <g font-family="monospace" font-size="12" letter-spacing="1.4" fill="#73e5d4"><text x="25" y="30">01 / LANGUAGES</text><text x="318" y="30">02 / FRAMEWORKS</text><text x="611" y="30">03 / DATA &amp; TOOLS</text></g>
+  <g stroke="#2c3d57"><path d="M300 23V186M593 23V186"/></g>
+  <g fill="#182940" stroke="#354967"><rect x="25" y="48" width="116" height="38" rx="8"/><rect x="153" y="48" width="121" height="38" rx="8"/><rect x="25" y="97" width="116" height="38" rx="8"/><rect x="153" y="97" width="121" height="38" rx="8"/>
+  <rect x="318" y="48" width="116" height="38" rx="8"/><rect x="446" y="48" width="121" height="38" rx="8"/><rect x="318" y="97" width="116" height="38" rx="8"/><rect x="446" y="97" width="121" height="38" rx="8"/>
+  <rect x="611" y="48" width="150" height="38" rx="8"/><rect x="611" y="97" width="150" height="38" rx="8"/></g>
+  <g text-anchor="middle"><text x="83" y="72">C++</text><text x="213" y="72">Python</text><text x="83" y="121">JavaScript</text><text x="213" y="121">Dart</text><text x="376" y="72">Flutter</text><text x="506" y="72">Node.js</text><text x="376" y="121">Express</text><text x="506" y="121">Flask</text><text x="686" y="72">MongoDB</text><text x="686" y="121">Git</text></g>
+  <g font-size="12" fill="#9cacc8"><text x="25" y="168">Problem solving &amp; application logic</text><text x="318" y="168">Mobile apps &amp; backend services</text><text x="611" y="168">Persistence &amp; version control</text></g>
+ </g>
+</svg>
